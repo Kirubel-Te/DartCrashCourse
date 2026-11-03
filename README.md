@@ -21,4 +21,3 @@ dart run main.dart
 
 Notes
 - Each `.dart` file is standalone and intended for learning — inspect and run them individually.
-- If you want, I can add brief file-level comments inside each `.dart` with usage notes.
