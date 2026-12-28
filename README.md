@@ -19,5 +19,3 @@ Quick start
 dart run main.dart
 ```
 
-Notes
-- Each `.dart` file is standalone and intended for learning — inspect and run them individually.
